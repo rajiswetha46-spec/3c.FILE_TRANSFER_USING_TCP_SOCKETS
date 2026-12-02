@@ -70,6 +70,7 @@ finally:
 
 ## OUPUT
 <img width="1493" height="957" alt="Screenshot 2026-11-21 210814" src="https://github.com/user-attachments/assets/faea76bb-0089-42fd-9ee2-4cbdff62de23" />
+<img width="1410" height="355" alt="Screenshot 2026-12-02 212920" src="https://github.com/user-attachments/assets/f7ef13af-0c10-40ca-b193-b32aa3f4871e" />
 
 ## RESULT
 Thus, the python program for creating File Transfer using TCP Sockets Links was 
